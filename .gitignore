@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+# The dataset is downloaded, not committed (see README)
+data/

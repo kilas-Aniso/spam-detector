@@ -1,0 +1,7 @@
+# Same versions the model was trained with: a model saved by one
+# scikit-learn version may not load correctly in another.
+scikit-learn==1.10.0
+joblib==1.6.0
+numpy==2.5.5
+scipy==1.18.1
+threadpoolctl==3.8.0
